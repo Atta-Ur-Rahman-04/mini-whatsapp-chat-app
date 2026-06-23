@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WhatsApp</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="new-card">
+      <h2>New Chat</h2>
+      <form method="post" action="/chats">
+        <input placeholder="Sender name..." name="from" />
+        <textarea
+          name="msg"
+          rows="4"
+          placeholder="Write your message here..."
+        ></textarea>
+        <input placeholder="Receiver name..." name="to" />
+        <button type="submit">Create Chat</button>
+      </form>
+    </div>
+  </body>
+</html>
